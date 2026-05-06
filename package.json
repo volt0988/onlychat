@@ -1,0 +1,16 @@
+{
+  "name": "onlychat",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client install && npm --prefix client run build && npm --prefix server install --omit=dev",
+    "start": "NODE_ENV=production node server/index.js",
+    "dev:server": "npm --prefix server run start",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "npm --prefix server run start & npm --prefix client run dev"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
